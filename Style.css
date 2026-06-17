@@ -1,0 +1,80 @@
+body{ 
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+    margin: 0;
+    background-color: #eef2f7;
+}
+h1{
+    font-size: 3,5rem;
+    margin-top: 2rem;
+    color: #3f51b5;
+}
+
+.dice-container{
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+.dice {
+    font-size: 7rem;
+    margin: 0 15 px;
+    display: inline-block;
+    transition: transfomr 1s ease, color .3s ease;
+}
+/* Animacion de giro y rebote*/
+.roll.animation{
+    animation: roll-bounce 1s forwards;
+}
+
+@keyframes roll-bounce{
+    0% { transform: translate(0)rotate(0deg);}
+    20% { transform: translate(-30px)rotate(180deg); }
+    50% { transform: translate(0)rotate(360deg); }
+    70% { transform: translate(-15px)rotate(540deg); }
+    100% { transform: translate(0)rotate(720deg); }
+}
+button{
+    background-color: #4f84b6;
+    color: bisque;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: #00bcd4;
+    buttom:hover
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+li span {
+    font-size: 3rem;
+    margin: 0.5rem;
+}
+
+li strong{
+    font-size: 2rem;
+    margin-left: 1rem;
+    color: #ffd700;
+}
+
+li{
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    background-color: rgb(79,126,126);
+    border-radius: 0.5rem;
+    box-shadow: 0 2px rgb(0,0,0,0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
